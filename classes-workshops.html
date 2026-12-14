@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classes &amp; Workshops | Chop Chop</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="classes.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body class="classes-page">
+    <div class="announcement">
+      <p>
+        Cooking classes on-site with new safety measures in place, are now open.
+        <a href="#">Book Your Place</a> or
+        <a href="#">Read More</a>
+      </p>
+    </div>
+
+    <header class="header">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">
+          <i class="fa-solid fa-utensils"></i>
+        </span>
+        <span class="logo-text">
+          <span class="logo-name">CHOP CHOP</span>
+          <span class="logo-subtitle">Cookery School</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <a href="demo-mode.html" class="login">
+          <i class="fa-solid fa-circle-user"></i>
+          <span>Log In</span>
+        </a>
+
+        <a href="demo-mode.html" class="gift-button">Gift Card</a>
+
+        <details class="menu">
+          <summary class="menu-button" aria-label="Open or close menu">
+            <span></span>
+            <span></span>
+            <span></span>
+            <strong class="menu-close-icon">&times;</strong>
+          </summary>
+
+          <nav class="menu-overlay" aria-label="Main navigation">
+            <a href="index.html">HOME</a>
+            <a href="classes-workshops.html">CLASSES</a>
+            <a href="events.html">EVENTS</a>
+            <a href="about-us.html">ABOUT US</a>
+            <a href="recipes.html">RECIPES</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="members.html">MEMBERS</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main>
+      <!-- მეორე გვერდის განსხვავებული შიგთავსი აქ ჩასვი -->
+      <section class="page-heading">
+        <h1>CLASSES &amp; WORKSHOPS</h1>
+        <p>
+          I'm a paragraph. Click here to add your own text and edit me. It’s
+          easy. Just click “Edit Text” or double click me to add your own
+          content and make changes to the font.
+        </p>
+      </section>
+      <!-- კურსების კატალოგის სექცია -->
+      <section class="classes-catalogue">
+        <!-- სექციის მთავარი სათაური -->
+        <h2>FIND THE CHEF IN YOU</h2>
+
+        <!-- ფილტრების საერთო კონტეინერი -->
+        <div class="class-filter">
+          <!-- ეს radio ღილაკი თავიდან ყველა კურსს აჩვენებს -->
+          <input type="radio" name="course-filter" id="program-all" checked />
+
+          <!-- ეს radio ღილაკი ზრდასრულების კურსებს აჩვენებს -->
+          <input type="radio" name="course-filter" id="program-adults" />
+
+          <!-- ეს radio ღილაკი ბავშვების კურსებს აჩვენებს -->
+          <input type="radio" name="course-filter" id="program-kids" />
+
+          <!-- ფილტრების დასაჭერი წარწერები; თითოეული radio ღილაკს უკავშირდება -->
+          <div class="class-filter-tabs">
+            <label for="program-all">All programs</label>
+            <label for="program-adults">For Adults</label>
+            <label for="program-kids">For Kids</label>
+          </div>
+
+          <!-- კურსების ბარათების ბადე -->
+          <div class="classes-grid">
+            <!-- adult კლასი ნიშნავს, რომ ბარათი ზრდასრულების ფილტრში გამოჩნდება -->
+            <article class="class-card adult">
+              <img
+                src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="Pizza-making class"
+              />
+              <h3>Pizza Making</h3>
+              <p>3 Days</p>
+              <strong>$80.00</strong>
+              <a href="online-pizza.html">View Details</a>
+            </article>
+
+            <!-- ზრდასრულების მეორე კურსი -->
+            <article class="class-card adult">
+              <img
+                src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="Cupcake workshop"
+              />
+              <h3>Cupcake Workshop</h3>
+              <p>5 Days</p>
+              <strong>$120.00</strong>
+              <a href="onsite-cupcake.html">View Details</a>
+            </article>
+
+            <!-- kids კლასი ბავშვების ფილტრში გამოჩნდება -->
+            <article class="class-card kids">
+              <img
+                src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="Cooking together in a kitchen"
+              />
+              <h3>Summer Cooking Camp</h3>
+              <p>2 Days</p>
+              <strong>$80.00</strong>
+              <a href="summer-cooking-camp.html">View Details</a>
+            </article>
+
+            <!-- ზრდასრულების კურსი -->
+            <article class="class-card adult vegetables-card">
+              <img
+                src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="Fresh vegetables"
+              />
+              <h3>Vegetables 101</h3>
+              <p>2 Days</p>
+              <strong>$80.00</strong>
+              <a href="#">View Details</a>
+            </article>
+
+            <!-- ზრდასრულების კურსი -->
+            <article class="class-card adult">
+              <img
+                src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="Fresh pasta"
+              />
+              <h3>Pasta Masterclass</h3>
+              <p>3 Days</p>
+              <strong>$80.00</strong>
+              <a href="online-pasta.html">View Details</a>
+            </article>
+
+            <!-- ზრდასრულების კურსი -->
+            <article class="class-card adult">
+              <img
+                src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="Mexican-style food"
+              />
+              <h3>Mexican Cooking</h3>
+              <p>2 Days</p>
+              <strong>$80.00</strong>
+              <a href="#">View Details</a>
+            </article>
+
+            <!-- ბავშვების კურსი -->
+            <article class="class-card kids">
+              <img
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="Chocolate cake"
+              />
+              <h3>Chocolate Workshop</h3>
+              <p>2 Days</p>
+              <strong>$80.00</strong>
+              <a href="#">View Details</a>
+            </article>
+
+            <!-- ზრდასრულების კურსი -->
+            <article class="class-card adult">
+              <img
+                src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="Thai-style food"
+              />
+              <h3>Thai Cooking</h3>
+              <p>3 Days</p>
+              <strong>$80.00</strong>
+              <a href="#">View Details</a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- გვერდის ქვედა ნაწილი -->
+      <footer class="footer">
+        <!-- Footer-ის ძირითადი სვეტები -->
+        <div class="footer-container">
+          <!-- ლოგო -->
+          <div class="footer-column footer-brand">
+            <a href="index.html" class="logo">
+              <span class="logo-icon">
+                <i class="fa-solid fa-utensils"></i>
+              </span>
+              <span class="logo-text">
+                <span class="logo-name">CHOP CHOP</span>
+                <span class="logo-subtitle">Cookery School</span>
+              </span>
+            </a>
+          </div>
+
+          <!-- მისამართი და სამუშაო საათები -->
+          <div class="footer-column">
+            <h3>VISIT US</h3>
+            <p>500 Terry Francine Street</p>
+            <p>San Francisco, CA 94158</p>
+            <p>Mail: info@mysite.com</p>
+            <p>Tel: 123-456-7890</p>
+            <p>Mon-Fri: 8am-6:30pm</p>
+            <p>Sat: 9am-4pm</p>
+            <p>Sun: Closed</p>
+          </div>
+
+          <!-- ელფოსტით გამოწერის ფორმა -->
+          <div class="footer-column">
+            <h3>STAY IN THE KNOW</h3>
+            <form class="subscribe-form">
+              <label for="email">Email*</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+              />
+              <label class="subscribe-check">
+                <input type="checkbox" required />
+                Yes, subscribe me to your newsletter.*
+              </label>
+              <button type="submit">Subscribe</button>
+            </form>
+          </div>
+
+          <!-- დამატებითი ბმულები და სოციალური ქსელები -->
+          <div class="footer-column footer-links">
+            <h3>QUESTIONS?<br />GET IN TOUCH</h3>
+            <a href="#">About Us</a>
+            <a href="#">FAQ</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+
+        <!-- საავტორო წარწერა და სოციალური ბმულები -->
+        <div class="footer-bottom">
+          <p>© 2035 by Chop Chop.</p>
+          <p>Powered and secured by <a href="#">Wix</a></p>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+            <a href="#" aria-label="X">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>

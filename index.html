@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chop Chop Cookery School</title>
+
+    <!-- CSS ფაილის დაკავშირება -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- საიტის ფონტები -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome აიკონები -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- ზედა საინფორმაციო ზოლი -->
+    <div class="announcement">
+      <p>
+        Cooking classes on-site with new safety measures in place, are now open.
+        <a href="#">Book Your Place</a> or
+        <a href="#">Read More</a>
+      </p>
+    </div>
+
+    <!-- მთავარი Header -->
+    <header class="header">
+      <!-- ლოგო -->
+      <a href="#" class="logo">
+        <span class="logo-icon">
+          <i class="fa-solid fa-utensils"></i>
+        </span>
+
+        <span class="logo-text">
+          <span class="logo-name">CHOP CHOP</span>
+          <span class="logo-subtitle">Cookery School</span>
+        </span>
+      </a>
+
+      <!-- მარჯვენა მხარის ღილაკები -->
+      <div class="header-actions">
+        <!-- შესვლის ღილაკი -->
+        <details class="signup-popup">
+          <summary class="login" aria-label="Open or close sign up form">
+            <i class="fa-solid fa-circle-user"></i>
+            <span class="signup-trigger-label">Log In</span>
+            <span class="signup-popup-close" aria-hidden="true">&times;</span>
+          </summary>
+          <div class="signup-popup-card">
+            <h2>Sign Up</h2>
+            <p>Join one of our cooking classes.</p>
+
+            <form class="signup-form">
+              <label for="signup-name">Name</label>
+              <input
+                id="signup-name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+              />
+
+              <label for="signup-email">Email</label>
+              <input
+                id="signup-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+
+              <button type="button">Register</button>
+            </form>
+          </div>
+        </details>
+
+        <!-- Gift Card ღილაკი -->
+        <a href="demo-mode.html" class="gift-button">Gift Card</a>
+
+        <!-- მენიუს აიკონი -->
+        <details class="menu">
+          <summary class="menu-button" aria-label="მენიუს გახსნა ან დახურვა">
+            <span></span>
+            <span></span>
+            <span></span>
+            <strong class="menu-close-icon">&times;</strong>
+          </summary>
+
+          <nav class="menu-overlay" aria-label="მთავარი მენიუ">
+            <a href="index.html">HOME</a>
+            <a href="classes-workshops.html">CLASSES</a>
+            <a href="events.html">EVENTS</a>
+            <a href="about-us.html">ABOUT US</a>
+            <a href="recipes.html">RECIPES</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="members.html">MEMBERS</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <!-- მთავარი სურათისა და ტექსტის განყოფილება -->
+    <main>
+      <section class="hero">
+        <!-- მარცხენა მხარის ტექსტი -->
+        <div class="hero-content">
+          <h1>
+            COOKING<br />
+            CLASSES FOR<br />
+            KIDS &amp; ADULTS
+          </h1>
+
+          <p>
+            Online &amp; Onsite Cooking Classes<br />
+            for Every Level
+          </p>
+
+          <!-- მთავარი ღილაკი -->
+          <a href="classes-workshops.html" class="join-button">Join a Class</a>
+        </div>
+      </section>
+      <!-- მეორე განყოფილება - კულინარიული კურსები -->
+      <section class="cooking-section">
+        <!-- განყოფილების სათაური -->
+        <div class="cooking-heading">
+          <h2>WHAT'S COOKING?</h2>
+
+          <!-- განყოფილების აღწერა -->
+          <p>
+            I'm a paragraph. Click here to add your own text and edit me. I’m a
+            great place for you to tell a story and let your users know a little
+            more about you.
+          </p>
+        </div>
+
+        <!-- სამი კურსის ბარათი -->
+        <div class="course-container">
+          <!-- პირველი კურსი -->
+          <div class="course-card">
+            <img
+              src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=700"
+              alt="Pizza making"
+            />
+            <h3>Online Pizza Making</h3>
+            <p class="price">$80.00</p>
+            <a href="online-pizza.html" class="details-button">View Details</a>
+          </div>
+
+          <!-- მეორე კურსი -->
+          <div class="course-card">
+            <img
+              src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=700"
+              alt="Cupcake workshop"
+            />
+            <h3>Onsite Cupcake Workshop</h3>
+            <p class="price">$120.00</p>
+            <a href="onsite-cupcake.html" class="details-button"
+              >View Details</a
+            >
+          </div>
+
+          <!-- მესამე კურსი -->
+          <div class="course-card">
+            <img
+              src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=700"
+              alt="Pasta making"
+            />
+            <h3>Online Pasta Masterclass</h3>
+            <p class="price">$80.00</p>
+            <a href="online-pasta.html" class="details-button">View Details</a>
+          </div>
+        </div>
+
+        <!-- ყველა კურსის ღილაკი -->
+        <div class="all-classes">
+          <p>All Classes &amp; Workshops</p>
+          <a href="classes-workshops.html" class="view-all-button">View All</a>
+        </div>
+      </section>
+      <!-- მესამე განყოფილება - Gift Card -->
+      <section class="gift-section">
+        <!-- მარცხენა მხარეს ფოტო -->
+        <div class="gift-image">
+          <img
+            src="gift-card-photo.png"
+            alt="Mother and daughter cooking together"
+          />
+        </div>
+
+        <!-- მარჯვენა მხარეს ტექსტი -->
+        <div class="gift-content">
+          <!-- მთავარი სათაური -->
+          <h2>
+            GET OUR<br />
+            GIFT CARD
+          </h2>
+
+          <!-- აღწერითი ტექსტი -->
+          <p>
+            I'm a paragraph. Click here to add your own text and edit me. It’s
+            easy. Just click “Edit Text” or double click me to add your own
+            content and make changes to the font.
+          </p>
+
+          <!-- შეძენის ღილაკი -->
+          <a href="demo-mode.html" class="gift-buy-button">Buy it Now</a>
+        </div>
+      </section>
+      <!-- ორი ფოტოიანი ბლოკი -->
+      <section class="feature-section">
+        <!-- მარცხენა ბლოკი -->
+        <div class="feature-card">
+          <img
+            src="https://static.wixstatic.com/media/82fcd3_7315bd7f381c4c0eb9c8734bb9120602~mv2.jpg/v1/fill/w_389%2Ch_434%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/82fcd3_7315bd7f381c4c0eb9c8734bb9120602~mv2.jpg"
+            alt="About Us"
+          />
+
+          <div class="feature-overlay">
+            <h2>ABOUT US</h2>
+            <p>
+              I'm a paragraph. Click here to add your own text and edit me. It’s
+              easy. Just click “Edit Text” or double click me to add your own
+              content and make changes to the font.
+            </p>
+            <a href="about-us.html" class="feature-button">READ OUR STORY</a>
+          </div>
+        </div>
+
+        <!-- მარჯვენა ბლოკი -->
+        <div class="feature-card">
+          <img
+            src="https://static.wixstatic.com/media/82fcd3_f607115d565c480fb107e9202339ca0e~mv2.jpeg/v1/fill/w_391%2Ch_261%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/82fcd3_f607115d565c480fb107e9202339ca0e~mv2.jpeg"
+            alt="Private Events"
+          />
+
+          <div class="feature-overlay">
+            <h2>PRIVATE EVENTS</h2>
+            <p>
+              I'm a paragraph. Click here to add your own text and edit me. It’s
+              easy. Just click “Edit Text” or double click me to add your own
+              content and make changes to the font.
+            </p>
+            <a href="events.html" class="feature-button">WHAT WE OFFER</a>
+          </div>
+        </div>
+      </section>
+      <!-- მეხუთე სექცია - Instagram ფოტოების გალერეა -->
+      <section class="instagram-section">
+        <!-- სექციის სათაური -->
+        <h2>FOLLOW US @chopchopcookery</h2>
+
+        <!-- ფოტოების კონტეინერი -->
+        <div class="instagram-gallery">
+          <div class="instagram-item">
+            <img
+              src="https://wixmp-19e700b7666f74a00729a0dd.wixmp.com/Instagram/Cooking_School_%28Chop_Chop%29/01.jpg"
+              alt="Cooking photo"
+            />
+            <div class="instagram-text">
+              #wix, #website,<br />
+              #freewebsite,<br />
+              #websitetemplate<br />
+              #wix.com
+            </div>
+          </div>
+          <div class="instagram-item">
+            <img
+              src="https://wixmp-19e700b7666f74a00729a0dd.wixmp.com/Instagram/Cooking_School_%28Chop_Chop%29/02.jpg"
+              alt="Cooking photo"
+            />
+            <div class="instagram-text">
+              #wix, #website,<br />
+              #freewebsite,<br />
+              #websitetemplate<br />
+              #wix.com
+            </div>
+          </div>
+          <div class="instagram-item">
+            <img
+              src="https://wixmp-19e700b7666f74a00729a0dd.wixmp.com/Instagram/Cooking_School_%28Chop_Chop%29/03.jpg"
+              alt="Cooking photo"
+            />
+            <div class="instagram-text">
+              #wix, #website,<br />
+              #freewebsite,<br />
+              #websitetemplate<br />
+              #wix.com
+            </div>
+          </div>
+          <div class="instagram-item">
+            <img
+              src="https://wixmp-19e700b7666f74a00729a0dd.wixmp.com/Instagram/Cooking_School_%28Chop_Chop%29/04.jpg"
+              alt="Cooking photo"
+            />
+            <div class="instagram-text">
+              #wix, #website,<br />
+              #freewebsite,<br />
+              #websitetemplate<br />
+              #wix.com
+            </div>
+          </div>
+          <div class="instagram-item">
+            <img
+              src="https://wixmp-19e700b7666f74a00729a0dd.wixmp.com/Instagram/Cooking_School_%28Chop_Chop%29/05.jpg"
+              alt="Cooking photo"
+            />
+            <div class="instagram-text">
+              #wix, #website,<br />
+              #freewebsite,<br />
+              #websitetemplate<br />
+              #wix.com
+            </div>
+          </div>
+          <div class="instagram-item">
+            <img
+              src="https://wixmp-19e700b7666f74a00729a0dd.wixmp.com/Instagram/Cooking_School_%28Chop_Chop%29/06.jpg"
+              alt="Cooking photo"
+            />
+            <div class="instagram-text">
+              #wix, #website,<br />
+              #freewebsite,<br />
+              #websitetemplate<br />
+              #wix.com
+            </div>
+          </div>
+          <div class="instagram-item">
+            <img
+              src="https://wixmp-19e700b7666f74a00729a0dd.wixmp.com/Instagram/Cooking_School_%28Chop_Chop%29/07.jpg"
+              alt="Cooking photo"
+            />
+            <div class="instagram-text">
+              #wix, #website,<br />
+              #freewebsite,<br />
+              #websitetemplate<br />
+              #wix.com
+            </div>
+          </div>
+          <div class="instagram-item">
+            <img
+              src="https://wixmp-19e700b7666f74a00729a0dd.wixmp.com/Instagram/Cooking_School_%28Chop_Chop%29/08.jpg"
+              alt="Cooking photo"
+            />
+            <div class="instagram-text">
+              #wix, #website,<br />
+              #freewebsite,<br />
+              #websitetemplate<br />
+              #wix.com
+            </div>
+          </div>
+          <div class="instagram-item">
+            <img
+              src="https://wixmp-19e700b7666f74a00729a0dd.wixmp.com/Instagram/Cooking_School_%28Chop_Chop%29/09.jpg"
+              alt="Cooking photo"
+            />
+            <div class="instagram-text">
+              #wix, #website,<br />
+              #freewebsite,<br />
+              #websitetemplate<br />
+              #wix.com
+            </div>
+          </div>
+          <div class="instagram-item">
+            <img
+              src="https://wixmp-19e700b7666f74a00729a0dd.wixmp.com/Instagram/Cooking_School_%28Chop_Chop%29/10.jpg"
+              alt="Cooking photo"
+            />
+            <div class="instagram-text">
+              #wix, #website,<br />
+              #freewebsite,<br />
+              #websitetemplate<br />
+              #wix.com
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- საიტის ბოლო ნაწილი -->
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-column footer-brand">
+            <a href="#" class="logo">
+              <span class="logo-icon">
+                <i class="fa-solid fa-utensils"></i>
+              </span>
+
+              <span class="logo-text">
+                <span class="logo-name">CHOP CHOP</span>
+                <span class="logo-subtitle">Cookery School</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="footer-column">
+            <h3>VISIT US</h3>
+
+            <p>500 Terry Francine Street</p>
+            <p>San Francisco, CA 94158</p>
+            <p>Mail: info@mysite.com</p>
+            <p>Tel: 123-456-7890</p>
+
+            <p>Mon-Fri: 8am-6:30pm</p>
+            <p>Sat: 9am-4pm</p>
+            <p>Sun: Closed</p>
+          </div>
+
+          <div class="footer-column">
+            <h3>STAY IN THE KNOW</h3>
+
+            <form class="subscribe-form">
+              <label for="email">Email*</label>
+
+              <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+              />
+
+              <label class="subscribe-check">
+                <input type="checkbox" required />
+                Yes, subscribe me to your newsletter.*
+              </label>
+
+              <button type="submit">Subscribe</button>
+            </form>
+          </div>
+
+          <div class="footer-column footer-links">
+            <h3>QUESTIONS?<br />GET IN TOUCH</h3>
+
+            <a href="#">About Us</a>
+            <a href="#">FAQ</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2035 by Chop Chop.</p>
+
+          <p>
+            Powered and secured by
+            <a href="#">Wix</a>
+          </p>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" aria-label="YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+
+            <a href="#" aria-label="X">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>

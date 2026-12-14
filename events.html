@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Special Events | Chop Chop</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="events.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body class="events-page">
+    <!-- ზედა საინფორმაციო ზოლი -->
+    <div class="announcement">
+      <p>
+        Cooking classes on-site with new safety measures in place, are now open.
+        <a href="#">Book Your Place</a> or
+        <a href="#">Read More</a>
+      </p>
+    </div>
+
+    <!-- საერთო ნავიგაცია -->
+    <header class="header">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">
+          <i class="fa-solid fa-utensils"></i>
+        </span>
+        <span class="logo-text">
+          <span class="logo-name">CHOP CHOP</span>
+          <span class="logo-subtitle">Cookery School</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <a href="demo-mode.html" class="login">
+          <i class="fa-solid fa-circle-user"></i>
+          <span>Log In</span>
+        </a>
+
+        <a href="demo-mode.html" class="gift-button">Gift Card</a>
+
+        <details class="menu">
+          <summary class="menu-button" aria-label="Open or close menu">
+            <span></span>
+            <span></span>
+            <span></span>
+            <strong class="menu-close-icon">&times;</strong>
+          </summary>
+
+          <nav class="menu-overlay" aria-label="Main navigation">
+            <a href="index.html">HOME</a>
+            <a href="classes-workshops.html">CLASSES</a>
+            <a href="events.html">EVENTS</a>
+            <a href="about-us.html">ABOUT US</a>
+            <a href="recipes.html">RECIPES</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="members.html">MEMBERS</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main>
+      <!-- გვერდის სათაური და აღწერა -->
+      <section class="events-intro">
+        <h1>SPECIAL EVENTS</h1>
+        <p>
+          Celebrate special moments with a cooking event designed for your
+          group. Tell us what you have in mind and we’ll help plan it.
+        </p>
+      </section>
+
+      <!-- ოთხი ღონისძიების ტიპი -->
+      <section class="events-grid" aria-label="Special event options">
+        <article class="event-card birthday-card">
+          <div class="event-card-content">
+            <i
+              class="fa-solid fa-cake-candles event-icon"
+              aria-hidden="true"
+            ></i>
+            <h2>BIRTHDAY<br />DINNERS</h2>
+            <p>
+              I'm a paragraph. Click here to add your own text and edit me. It’s
+              easy. Just click “Edit Text” or double click me to add your own
+              content and make changes to the font.
+            </p>
+          </div>
+        </article>
+
+        <article class="event-card baby-card">
+          <div class="event-card-content">
+            <i class="fa-solid fa-baby event-icon" aria-hidden="true"></i>
+            <h2>BABY<br />SHOWERS</h2>
+            <p>
+              I'm a paragraph. Click here to add your own text and edit me. It’s
+              easy. Just click “Edit Text” or double click me to add your own
+              content and make changes to the font.
+            </p>
+          </div>
+        </article>
+
+        <article class="event-card corporate-card">
+          <div class="event-card-content">
+            <i
+              class="fa-solid fa-people-group event-icon"
+              aria-hidden="true"
+            ></i>
+            <h2>CORPORATE<br />EVENTS</h2>
+            <p>
+              I'm a paragraph. Click here to add your own text and edit me. It’s
+              easy. Just click “Edit Text” or double click me to add your own
+              content and make changes to the font.
+            </p>
+          </div>
+        </article>
+
+        <article class="event-card custom-card">
+          <div class="event-card-content">
+            <i
+              class="fa-solid fa-champagne-glasses event-icon"
+              aria-hidden="true"
+            ></i>
+            <h2>CUSTOMIZE<br />YOUR EVENT</h2>
+            <p>
+              I'm a paragraph. Click here to add your own text and edit me. It’s
+              easy. Just click “Edit Text” or double click me to add your own
+              content and make changes to the font.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <!-- საკონტაქტო ტექსტი და ფორმა -->
+      <section class="events-contact">
+        <div class="events-contact-inner">
+          <div class="events-contact-copy">
+            <h2>WOULD YOU<br />LIKE TO KNOW<br />MORE?</h2>
+            <p>Send us a message and we’ll get back to you.</p>
+          </div>
+
+          <form class="events-contact-form">
+            <div class="name-fields">
+              <label>
+                First name*
+                <input type="text" name="first-name" required />
+              </label>
+              <label>
+                Last name*
+                <input type="text" name="last-name" required />
+              </label>
+            </div>
+
+            <label>
+              Email*
+              <input type="email" name="email" required />
+            </label>
+
+            <label>
+              Message
+              <textarea name="message" rows="4"></textarea>
+            </label>
+
+            <button type="submit">Submit</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <!-- საერთო footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Footer-ის ლოგო -->
+        <div class="footer-column footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-icon">
+              <i class="fa-solid fa-utensils"></i>
+            </span>
+            <span class="logo-text">
+              <span class="logo-name">CHOP CHOP</span>
+              <span class="logo-subtitle">Cookery School</span>
+            </span>
+          </a>
+        </div>
+
+        <!-- მისამართი და სამუშაო საათები -->
+        <div class="footer-column">
+          <h3>VISIT US</h3>
+          <p>500 Terry Francine Street</p>
+          <p>San Francisco, CA 94158</p>
+          <p>Mail: info@mysite.com</p>
+          <p>Tel: 123-456-7890</p>
+          <p>Mon-Fri: 8am-6:30pm</p>
+          <p>Sat: 9am-4pm</p>
+          <p>Sun: Closed</p>
+        </div>
+
+        <!-- ელფოსტით გამოწერის ფორმა -->
+        <div class="footer-column">
+          <h3>STAY IN THE KNOW</h3>
+          <form class="subscribe-form">
+            <label for="email">Email*</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Enter your email"
+              required
+            />
+            <label class="subscribe-check">
+              <input type="checkbox" required />
+              Yes, subscribe me to your newsletter.*
+            </label>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+
+        <!-- დამატებითი ბმულები -->
+        <div class="footer-column footer-links">
+          <h3>QUESTIONS?<br />GET IN TOUCH</h3>
+          <a href="#">About Us</a>
+          <a href="#">FAQ</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+
+      <!-- საავტორო წარწერა და სოციალური ბმულები -->
+      <div class="footer-bottom">
+        <p>© 2035 by Chop Chop.</p>
+        <p>Powered and secured by <a href="#">Wix</a></p>
+
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a href="#" aria-label="X">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

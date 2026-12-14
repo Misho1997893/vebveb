@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Summer Cooking Camp | Chop Chop</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="announcement">
+      <p>
+        Cooking classes on-site with new safety measures in place, are now open.
+        <a href="classes-workshops.html">Book Your Place</a> or
+        <a href="classes-workshops.html">Read More</a>
+      </p>
+    </div>
+
+    <header class="header">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">
+          <i class="fa-solid fa-utensils"></i>
+        </span>
+        <span class="logo-text">
+          <span class="logo-name">CHOP CHOP</span>
+          <span class="logo-subtitle">Cookery School</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <a href="demo-mode.html" class="login">
+          <i class="fa-solid fa-circle-user"></i>
+          <span>Log In</span>
+        </a>
+
+        <a href="demo-mode.html" class="gift-button">Gift Card</a>
+
+        <details class="menu">
+          <summary class="menu-button" aria-label="Open or close menu">
+            <span></span>
+            <span></span>
+            <span></span>
+            <strong class="menu-close-icon">&times;</strong>
+          </summary>
+
+          <nav class="menu-overlay" aria-label="Main navigation">
+            <a href="index.html">HOME</a>
+            <a href="classes-workshops.html">CLASSES</a>
+            <a href="events.html">EVENTS</a>
+            <a href="about-us.html">ABOUT US</a>
+            <a href="recipes.html">RECIPES</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="members.html">MEMBERS</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main>
+      <div class="flex w-full justify-center">
+        <section
+          class="summer-camp-layout mx-auto grid h-[512px] w-[90%] max-w-[1140px] grid-cols-2"
+        >
+          <img
+            class="summer-camp-image block h-full w-full object-cover object-center"
+            src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=1200"
+            alt="Kids cooking together in a kitchen"
+          />
+
+          <div
+            class="summer-camp-info flex min-h-[512px] flex-col items-center justify-center bg-[#cce9e7] px-8 text-center text-[#292929]"
+          >
+            <h1 class="mb-6 text-[30px] font-normal max-[500px]:text-[24px]">
+              Summer Cooking Camp
+            </h1>
+
+            <p class="flex flex-col gap-2 text-base">
+              <span class="text-xl">2</span>
+              <span>Days</span>
+            </p>
+          </div>
+        </section>
+      </div>
+
+      <section class="grid w-full justify-items-center pt-[18px] pb-[45px]">
+        <div
+          class="mx-auto flex w-full max-w-[414px] flex-col gap-24 px-4 text-center max-[500px]:gap-8"
+        >
+          <div class="border-b border-[#ccc] py-[60px]">
+            <h2 class="mb-5 text-lg font-normal">About</h2>
+
+            <p class="mb-8 text-sm leading-7">
+              Join our fun two-day cooking camp. Kids can learn basic cooking
+              skills and prepare delicious dishes in a welcoming kitchen.
+            </p>
+
+            <p class="mt-6 text-sm leading-7">
+              You can also join this program via the mobile app.
+              <a href="#" class="text-[#27834d] underline">Go to the app</a>
+            </p>
+          </div>
+
+          <div class="border-b border-[#ccc] py-12">
+            <h2 class="mb-5 text-lg font-normal">Instructors</h2>
+            <p class="text-left text-sm leading-7">Chop Chop Cookery School</p>
+          </div>
+
+          <div class="border-b border-[#ccc] py-12">
+            <h2 class="mb-5 text-lg font-normal">Price</h2>
+            <p class="text-left text-sm leading-7">$80.00</p>
+          </div>
+
+          <div class="py-12">
+            <h2 class="mb-5 text-lg font-normal">Share</h2>
+
+            <div class="flex justify-center gap-[30px]">
+              <a href="#" aria-label="Facebook" class="text-sm text-[#333]">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="#" aria-label="X" class="text-sm text-[#333]">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+              <a href="#" aria-label="LinkedIn" class="text-sm text-[#333]">
+                <i class="fa-brands fa-linkedin"></i>
+              </a>
+              <a href="#" aria-label="Link" class="text-sm text-[#333]">
+                <i class="fa-solid fa-link"></i>
+              </a>
+            </div>
+          </div>
+
+          <a
+            href="demo-mode.html"
+            class="self-center -translate-y-8 max-[500px]:-translate-y-9 mt-6 flex h-[30px] w-[75px] items-center justify-center rounded-full bg-[#27834d] text-center text-base text-white no-underline hover:bg-[#1d6039]"
+          >
+            Join
+          </a>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-column footer-brand">
+            <a href="index.html" class="logo">
+              <span class="logo-icon">
+                <i class="fa-solid fa-utensils"></i>
+              </span>
+              <span class="logo-text">
+                <span class="logo-name">CHOP CHOP</span>
+                <span class="logo-subtitle">Cookery School</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="footer-column">
+            <h3>VISIT US</h3>
+            <p>500 Terry Francine Street</p>
+            <p>San Francisco, CA 94158</p>
+            <p>Mail: info@mysite.com</p>
+            <p>Tel: 123-456-7890</p>
+            <p>Mon-Fri: 8am-6:30pm</p>
+            <p>Sat: 9am-4pm</p>
+            <p>Sun: Closed</p>
+          </div>
+
+          <div class="footer-column">
+            <h3>STAY IN THE KNOW</h3>
+            <form class="subscribe-form">
+              <label for="email">Email*</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+              />
+              <label class="subscribe-check">
+                <input type="checkbox" required />
+                Yes, subscribe me to your newsletter.*
+              </label>
+              <button type="submit">Subscribe</button>
+            </form>
+          </div>
+
+          <div class="footer-column footer-links">
+            <h3>QUESTIONS?<br />GET IN TOUCH</h3>
+            <a href="about-us.html">About Us</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2035 by Chop Chop.</p>
+          <p>Powered and secured by <a href="#">Wix</a></p>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+            <a href="#" aria-label="X">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>

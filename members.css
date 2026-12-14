@@ -1,0 +1,140 @@
+.members-main {
+  box-sizing: border-box;
+  min-height: 500px;
+  padding: 24px 24px 70px;
+  background: #f5f4ed;
+}
+
+.members-toolbar {
+  display: grid;
+  grid-template-columns: minmax(170px, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  max-width: 970px;
+  margin: 0 auto;
+}
+
+.members-filter select {
+  padding: 4px 20px 4px 0;
+  border: 0;
+  background: transparent;
+  color: #555;
+  font: inherit;
+  font-size: 14px;
+}
+
+.members-toolbar-actions {
+  display: grid;
+  grid-template-columns: 22px 22px minmax(240px, 324px) 20px;
+  align-items: center;
+  gap: 14px;
+}
+
+.members-view-button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #292929;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.members-view-button:first-child {
+  color: #27834d;
+}
+
+.members-search {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 4px 0 8px;
+  border-bottom: 1px solid #999;
+  color: #555;
+}
+
+.members-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #292929;
+  font: inherit;
+  font-size: 14px;
+}
+
+.members-count {
+  color: #999;
+  font-size: 12px;
+  text-align: right;
+}
+
+.members-login {
+  display: grid;
+  justify-items: center;
+  max-width: 700px;
+  margin: 88px auto 0;
+  text-align: center;
+}
+
+.members-login h1 {
+  margin: 0 0 24px;
+  color: #292929;
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.members-login p {
+  margin: 0 0 34px;
+  color: #555;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.members-login-button {
+  display: grid;
+  place-items: center;
+  width: 160px;
+  height: 40px;
+  background: #27834d;
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.members-login-button:hover {
+  background: #32945a;
+}
+
+@media (max-width: 500px) {
+  .members-main {
+    min-height: 500px;
+    padding: 22px 18px 50px;
+  }
+
+  .members-toolbar {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .members-toolbar-actions {
+    grid-template-columns: 22px 22px minmax(0, 1fr) 20px;
+    gap: 10px;
+  }
+
+  .members-login {
+    margin-top: 70px;
+  }
+
+  .members-login h1 {
+    font-size: 22px;
+  }
+
+  .members-login p {
+    font-size: 14px;
+  }
+}

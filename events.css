@@ -1,0 +1,270 @@
+/* EVENTS გვერდის სათაურის სექცია */
+.events-page .events-intro {
+  padding: 55px 20px 40px;
+  background: #f5f4ed;
+  font-family: "Jost", sans-serif;
+  text-align: center;
+}
+
+.events-page .events-intro h1 {
+  margin: 0 0 16px;
+  color: #292929;
+  font-size: clamp(48px, 6vw, 72px);
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+.events-page .events-intro p {
+  max-width: 470px;
+  margin: 0 auto;
+  color: #292929;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* ოთხი ფერადი ბარათის ბადე */
+.events-page .events-grid {
+  width: 92%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 15px 0 45px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 8vw, 80px);
+  background: #f5f4ed;
+}
+
+/* ბარათების სიგანე უცვლელია, სიმაღლე გაზრდილია */
+.events-page .event-card {
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Jost", sans-serif;
+}
+
+.events-page .event-card-content {
+  width: 350px;
+  max-width: 100%;
+  text-align: left;
+  transform: translateY(20px);
+}
+
+/* ღონისძიების აიკონი */
+.events-page .event-icon {
+  display: block;
+  margin: 0 auto 45px;
+  color: #ff6848;
+  font-size: 80px;
+  text-align: center;
+}
+
+.events-page .baby-card .event-icon {
+  color: #ff6848;
+}
+
+.events-page .corporate-card .event-icon {
+  color: #27834d;
+}
+
+.events-page .custom-card .event-icon {
+  color: #fff1e9;
+}
+
+/* ბარათების სათაურები */
+.events-page .event-card h2 {
+  margin: 0 0 10px;
+  color: #292929;
+  font-size: clamp(24px, 6.4vw, 64px);
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+/* ბარათების აღწერები */
+.events-page .event-card p {
+  margin: 0;
+  color: #292929;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* ოთხი ბარათის ფონის ფერები */
+.events-page .birthday-card {
+  background: #e9dfb2;
+}
+
+.events-page .baby-card {
+  background: #91cec5;
+}
+
+.events-page .corporate-card {
+  background: #c7e6e4;
+}
+
+.events-page .custom-card {
+  background: #ff6848;
+}
+
+/* თეთრი საკონტაქტო სექცია */
+.events-page .events-contact {
+  padding: 105px 24px;
+  background: #fff;
+  font-family: "Jost", sans-serif;
+}
+
+/* სათაური და ფორმა გვერდიგვერდ */
+.events-page .events-contact-inner {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 80px;
+  align-items: start;
+}
+
+/* მარცხენა მხარის საკონტაქტო სათაური */
+.events-page .events-contact-copy h2 {
+  margin: 0 0 22px;
+  color: #292929;
+  font-size: clamp(42px, 4vw, 58px);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+/* მარცხენა მხარის მოკლე ტექსტი */
+.events-page .events-contact-copy p {
+  margin: 0;
+  color: #292929;
+  font-size: 20px;
+}
+
+/* ფორმის ველების ვერტიკალური განლაგება */
+.events-page .events-contact-form {
+  display: grid;
+  gap: 20px;
+  max-width: 400px;
+}
+
+/* სახელი და გვარი ერთ ხაზზე */
+.events-page .name-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* ფორმის ველების სათაურები */
+.events-page .events-contact-form label {
+  min-width: 0;
+  display: grid;
+  gap: 8px;
+  color: #292929;
+  font-size: 16px;
+}
+
+/* ტექსტური ველების საერთო სტილი */
+.events-page .events-contact-form input,
+.events-page .events-contact-form textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #477d78;
+  border-radius: 0;
+  background: #f5f4ed;
+  color: #292929;
+  font: inherit;
+}
+
+/* ტექსტური ველის სიმაღლე და ზომის შეცვლის боломж */
+.events-page .events-contact-form textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+/* ფორმის Submit ღილაკი */
+.events-page .events-contact-form button {
+  width: 194px;
+  min-height: 43px;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 24px;
+  background: #27834d;
+  color: #fff;
+  font-family: "Jost", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Submit ღილაკის hover ფერი */
+.events-page .events-contact-form button:hover {
+  background: #32945a;
+}
+
+@media (max-width: 900px) {
+  .events-page .events-contact-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 48px;
+  }
+
+  .events-page .events-contact-form {
+    width: 100%;
+    max-width: 600px;
+  }
+}
+
+/* მობილურზე სექციები და ბარათები ერთ სვეტად */
+@media (max-width: 500px) {
+  .events-page .events-intro {
+    padding: 40px 16px 30px;
+  }
+  .events-page .event-card h2 {
+    font-size: clamp(28px, 7vw, 36px);
+    overflow-wrap: anywhere;
+  }
+
+  .events-page .event-card p {
+    font-size: 16px;
+  }
+
+  .events-page .events-intro h1 {
+    font-size: 42px;
+  }
+
+  .events-page .events-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .events-page .event-card {
+    min-height: 480px;
+    padding: 24px;
+  }
+
+  .events-page .events-contact {
+    padding: 50px 18px;
+  }
+
+  .events-page .events-contact-inner {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .events-page .events-contact-copy h2 {
+    font-size: 42px;
+  }
+}
+
+/* ძალიან ვიწრო ეკრანზე სახელი და გვარი ცალ-ცალკე */
+@media (max-width: 400px) {
+  .events-page .name-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .events-page .events-contact-form button {
+    width: 100%;
+  }
+}

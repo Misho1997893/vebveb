@@ -1,0 +1,196 @@
+/* About Us გვერდის მთავარი კონტეინერი */
+.about-page .about-main {
+  width: 100%;
+  font-family: "Jost", sans-serif;
+}
+
+/* გვერდის ზედა სათაური */
+.about-page .about-heading {
+  min-height: 160px;
+  padding: 32px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #f5f4ed;
+  text-align: center;
+}
+
+.about-page .about-heading h1 {
+  margin: 0 0 10px;
+  color: #292929;
+  font-size: clamp(40px, 5vw, 80px);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.about-page .about-heading p {
+  max-width: 470px;
+  margin: 0;
+  color: #292929;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+/* ისტორიის სექცია ტექსტითა და ფოტოთი */
+.about-page .our-story {
+  padding: 30px max(24px, calc((100% - 1000px) / 2));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(220px, 28vw, 480px);
+  align-items: center;
+  gap: clamp(24px, 5vw, 60px);
+  background: #fff;
+}
+
+.about-page .our-story-text {
+  max-width: 320px;
+}
+
+.about-page .our-story-text h2 {
+  margin: 0 0 12px;
+  color: #292929;
+  font-size: 60px;
+  font-weight: 400;
+}
+
+.about-page .our-story-text p {
+  margin: 0 0 16px;
+  color: #292929;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.about-page .our-story img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 5;
+  object-fit: cover;
+}
+
+/* შეფების სექცია და მისი სათაური */
+.about-page .chefs-section {
+  padding: 45px 24px 65px;
+  background: #f5f4ed;
+}
+
+.about-page .chefs-heading {
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.about-page .chefs-heading h2 {
+  margin: 0 0 8px;
+  color: #292929;
+  font-size: 65px;
+  font-weight: 400;
+}
+
+.about-page .chefs-heading p {
+  max-width: 400px;
+  margin: 0 auto;
+  color: #292929;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+/* ოთხი ქარდი ორ სვეტად */
+.about-page .chefs-grid {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 460px));
+  justify-content: space-between;
+  column-gap: 80px;
+  row-gap: 100px;
+}
+
+.about-page .chef-card {
+  margin-top: 68px;
+  padding: 0 44px 42px;
+  border-radius: 30px;
+  background: #c7e6e4;
+}
+
+.about-page .chef-card img {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 420px;
+  margin-top: -68px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.about-page .chef-card h3 {
+  margin: 22px 0 5px;
+  color: #292929;
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.about-page .chef-card p {
+  margin: 0;
+  color: #292929;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* 500px-მდე ეკრანებზე სექციები ერთ სვეტად ეწყობა */
+@media (max-width: 500px) {
+  .about-page .about-heading {
+    min-height: 150px;
+    padding: 30px 18px;
+  }
+
+  .about-page .about-heading h1 {
+    font-size: 34px;
+  }
+
+  .about-page .about-heading p {
+    font-size: 12px;
+  }
+
+  .about-page .our-story {
+    padding: 35px 20px;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .about-page .our-story-text {
+    max-width: none;
+  }
+
+  .about-page .our-story-text h2 {
+    font-size: 30px;
+  }
+
+  .about-page .our-story img {
+    width: 100%;
+    max-width: none;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    justify-self: center;
+  }
+
+  .about-page .chefs-section {
+    padding: 38px 20px 50px;
+  }
+
+  .about-page .chefs-heading h2 {
+    font-size: 30px;
+  }
+
+  .about-page .chefs-grid {
+    max-width: 360px;
+    grid-template-columns: minmax(0, 1fr);
+    justify-content: center;
+    row-gap: 34px;
+  }
+
+  .about-page .chef-card img {
+    height: 420px;
+  }
+}
